@@ -44,7 +44,7 @@ export function Footer() {
               Redefining enterprise operations with next-generation cloud architecture, massive scalability, and uncompromising security protocols.
             </p>
             <div className="flex space-x-6 pt-2">
-              <a href="#" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
+              <a href="https://www.facebook.com/profile.php?id=61586772213060" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
                 <span className="sr-only">Facebook</span>
                 <Facebook className="h-6 w-6" />
               </a>
@@ -56,7 +56,7 @@ export function Footer() {
                 <span className="sr-only">Twitter</span>
                 <Twitter className="h-6 w-6" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
+              <a href="https://www.linkedin.com/in/usman-imran-a978022b4" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
                 <span className="sr-only">LinkedIn</span>
                 <Linkedin className="h-6 w-6" />
               </a>
