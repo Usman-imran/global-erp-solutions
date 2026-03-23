@@ -11,6 +11,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Global ERP Solutions",
   description: "Enterprise Resource Planning for Global Businesses",
+  icons: {
+    icon: [
+      { url: '/icon.png', href: '/icon.png' },
+    ],
+    shortcut: '/icon.png',
+    apple: '/icon.png',
+  },
 };
 
 export default function RootLayout({
