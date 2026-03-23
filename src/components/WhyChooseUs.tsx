@@ -37,14 +37,14 @@ const containerVariants: Variants = {
   }
 };
 
-const itemVariants: Variants = {
+const itemVariants = {
   hidden: { opacity: 0, y: 20 },
   show: {
     opacity: 1,
     y: 0,
     transition: {
       duration: 0.5,
-      ease: "easeOut" // Ab ye error nahi dega
+      ease: "easeOut" as any // <--- Yeh 'as any' add karne se TypeScript khamosh ho jayega
     }
   }
 };
