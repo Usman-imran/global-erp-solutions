@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 import { Coins, Zap, Code2, Headphones, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
@@ -27,7 +27,7 @@ const VALUE_PILLARS = [
   }
 ];
 
-const containerVariants = {
+const containerVariants: Variants = {
   hidden: { opacity: 0 },
   show: {
     opacity: 1,
@@ -37,12 +37,15 @@ const containerVariants = {
   }
 };
 
-const itemVariants = {
-  hidden: { opacity: 0, y: 30 },
-  show: { 
-    opacity: 1, 
+const itemVariants: Variants = {
+  hidden: { opacity: 0, y: 20 },
+  show: {
+    opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" }
+    transition: {
+      duration: 0.5,
+      ease: "easeOut" // Ab ye error nahi dega
+    }
   }
 };
 
@@ -50,8 +53,8 @@ export function WhyChooseUs() {
   return (
     <div id="why-choose-us" className="bg-[#191C27] py-24 sm:py-32 overflow-hidden border-t border-gray-800">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        
-        <motion.div 
+
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -68,8 +71,8 @@ export function WhyChooseUs() {
             We don&apos;t just deploy software. We engineer scalable operational frameworks designed explicitly for growth.
           </p>
         </motion.div>
-        
-        <motion.div 
+
+        <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="show"
@@ -108,8 +111,8 @@ export function WhyChooseUs() {
           <p className="text-lg font-bold text-gray-300 drop-shadow-sm">
             Stop struggling with rigid software. Let us simplify your business today.
           </p>
-          <Link 
-            href="/#contact" 
+          <Link
+            href="/#contact"
             className="inline-flex items-center gap-2 rounded-lg bg-[#3B82F6] px-6 py-3 text-sm font-black tracking-wide text-white shadow-lg hover:bg-blue-500 hover:shadow-[0_0_20px_rgba(59,130,246,0.5)] transition-all group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3B82F6]"
           >
             Start Your Transformation <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
