@@ -9,8 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Global ERP Solutions",
-  description: "Enterprise Resource Planning for Global Businesses",
+  metadataBase: new URL('https://global-erp-solutions.vercel.app'),
+  title: "Global ERP Solutions | Expert Business Management Software",
+  description: "Streamline operations with Global ERP Solutions. Tailored ERP software for manufacturing, retail, construction & healthcare. Request a free consultation.",
   icons: {
     icon: [
       { url: '/icon.png', href: '/icon.png' },
