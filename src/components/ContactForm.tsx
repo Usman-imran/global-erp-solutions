@@ -32,7 +32,7 @@ export function ContactForm() {
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          access_key: '420b0c01-480f-4f76-b53e-f589a37a442f',
+          access_key: '79334bfa-6c26-4348-9463-52090c993ccd',
           name: data.name,
           email: data.email,
           company: data.company,
