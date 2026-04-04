@@ -25,17 +25,26 @@ export function ContactForm() {
     setSubmitError(null);
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          Accept: 'application/json',
         },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          access_key: '420b0c01-480f-4f76-b53e-f589a37a442f',
+          name: data.name,
+          email: data.email,
+          company: data.company,
+          industry: data.industry,
+          message: data.message,
+        }),
       });
 
-      if (!response.ok) {
-        const body = await response.json().catch(() => ({}));
-        throw new Error(body.error || `Request failed (${response.status})`);
+      const result = await response.json();
+
+      if (!result.success) {
+        throw new Error(result.message || 'Submission failed. Please try again.');
       }
 
       setIsSuccess(true);
