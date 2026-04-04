@@ -16,10 +16,13 @@ type FormData = {
 
 export function ContactForm() {
   const [isSuccess, setIsSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const { register, handleSubmit, formState: { errors, isSubmitting }, reset } = useForm<FormData>();
 
   const onSubmit = async (data: FormData) => {
     if (data.honeypot) return; // Silent discard for spam bots
+
+    setSubmitError(null);
 
     try {
       const response = await fetch('/api/contact', {
@@ -31,7 +34,8 @@ export function ContactForm() {
       });
 
       if (!response.ok) {
-        throw new Error('Failed to dispatch payload. Check Server connection.');
+        const body = await response.json().catch(() => ({}));
+        throw new Error(body.error || `Request failed (${response.status})`);
       }
 
       setIsSuccess(true);
@@ -41,7 +45,7 @@ export function ContactForm() {
       setTimeout(() => setIsSuccess(false), 5000);
     } catch (error) {
       console.error(error);
-      alert("Error: Backend integration missing or environment variables not populated. Please ensure your Server is configured.");
+      setSubmitError(error instanceof Error ? error.message : 'An unexpected error occurred.');
     }
   };
 
@@ -236,6 +240,10 @@ export function ContactForm() {
                         </div>
                       </div>
                     </div>
+
+                    {submitError && (
+                      <p className="text-sm font-medium text-rose-400 bg-rose-500/10 border border-rose-500/20 rounded-xl px-4 py-3">{submitError}</p>
+                    )}
 
                     <div className="mt-10">
                       <button
