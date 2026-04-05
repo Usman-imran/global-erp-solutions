@@ -1,29 +1,29 @@
 'use client';
 
 import { motion, Variants } from 'framer-motion';
-import { Coins, Zap, Code2, Headphones, ArrowRight } from 'lucide-react';
+import { Package, BadgeDollarSign, BarChart3, TrendingUp, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 const VALUE_PILLARS = [
   {
-    title: 'Cost-Effective Excellence',
-    description: "Get the world's most powerful ERP at a fraction of the cost of legacy systems like SAP or Oracle.",
-    icon: Coins,
+    title: 'Inventory Management',
+    description: "Gain real-time visibility across all stock locations with our cloud-based inventory management system. Eliminate over-purchasing, reduce carrying costs, and prevent stockouts with intelligent automated reordering.",
+    icon: Package,
   },
   {
-    title: 'Agile Implementation',
-    description: "Our Odoo experts ensure your business goes digital in weeks, not months, with a zero-downtime approach.",
-    icon: Zap,
+    title: 'Financial Automation',
+    description: "Automate accounts payable, receivable, payroll, and multi-currency reconciliation within a single ERP platform. Our financial automation eliminates manual data entry and ensures 100% accuracy across all business entities.",
+    icon: BadgeDollarSign,
   },
   {
-    title: 'Bespoke Customization',
-    description: "Beyond standard apps, we develop custom Odoo modules tailored specifically to your unique workflow.",
-    icon: Code2,
+    title: 'Real-time Reporting',
+    description: "Access live dashboards and customizable reports covering sales, procurement, HR, and operations. Make faster, data-driven decisions with real-time reporting built directly into your Global ERP Solutions platform.",
+    icon: BarChart3,
   },
   {
-    title: 'Local Support, Global Standards',
-    description: "Based in Karachi, we provide real-time, on-ground support whenever your team needs help.",
-    icon: Headphones,
+    title: 'Scalability',
+    description: "Start with the modules you need today and expand as your business grows — with zero disruption. Our cloud-based ERP architecture scales seamlessly from SMEs to enterprise-level operations across Pakistan.",
+    icon: TrendingUp,
   }
 ];
 
@@ -51,7 +51,7 @@ const itemVariants = {
 
 export function WhyChooseUs() {
   return (
-    <div id="why-choose-us" className="bg-[#191C27] py-24 sm:py-32 overflow-hidden border-t border-gray-800">
+    <section id="why-choose-us" aria-label="Why Choose Us" className="bg-[#191C27] py-24 sm:py-32 overflow-hidden border-t border-gray-800">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
 
         <motion.div
@@ -65,7 +65,7 @@ export function WhyChooseUs() {
             Implementation Experts
           </div>
           <h2 className="text-3xl font-black tracking-tight text-white sm:text-4xl text-center drop-shadow-sm">
-            Why Choose Us as Your <span className="text-[#3B82F6]">Odoo Partner?</span>
+            Why Choose Global ERP Solutions as Your <span className="text-[#3B82F6]">Odoo Partner?</span>
           </h2>
           <p className="mt-4 text-lg text-gray-400">
             We don&apos;t just deploy software. We engineer scalable operational frameworks designed explicitly for growth.
@@ -120,6 +120,6 @@ export function WhyChooseUs() {
         </motion.div>
 
       </div>
-    </div>
+    </section>
   );
 }

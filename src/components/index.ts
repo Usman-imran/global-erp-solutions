@@ -7,3 +7,4 @@ export * from './ContactForm';
 export * from './About';
 export * from './Solutions';
 export * from './WhyOdoo';
+export * from './FAQ';

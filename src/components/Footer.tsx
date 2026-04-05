@@ -48,11 +48,11 @@ export function Footer() {
                 <span className="sr-only">Facebook</span>
                 <Facebook className="h-6 w-6" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
+              <a href="https://www.instagram.com/muneebjawed455?igsh=MWU2aGY2dXBsaTNyNA%3D%3D" target= "_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
                 <span className="sr-only">Instagram</span>
                 <Instagram className="h-6 w-6" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
+              <a href="https://x.com/muneeb4886" target= "_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#3B82F6] transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]">
                 <span className="sr-only">Twitter</span>
                 <Twitter className="h-6 w-6" />
               </a>

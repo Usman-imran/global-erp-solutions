@@ -1,4 +1,4 @@
-import { Hero, About, Modules, Solutions, WhyOdoo, WhyChooseUs, ContactForm } from '../components';
+import { Hero, About, Modules, Solutions, WhyOdoo, WhyChooseUs, FAQ, ContactForm } from '../components';
 
 export default function Home() {
   return (
@@ -9,6 +9,7 @@ export default function Home() {
       <Solutions />
       <WhyOdoo />
       <WhyChooseUs />
+      <FAQ />
       <ContactForm />
     </main>
   );

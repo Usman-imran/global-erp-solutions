@@ -37,6 +37,9 @@ export function Navbar() {
               <a href="/#why-choose-us" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
                 Why Choose Us
               </a>
+              <a href="/#faq" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
+                FAQ
+              </a>
               <a href="/#contact" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
                 Contact Us
               </a>
@@ -103,6 +106,13 @@ export function Navbar() {
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Why Choose Us
+              </a>
+              <a
+                href="/#faq"
+                className="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-gray-800 hover:text-white transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                FAQ
               </a>
               <a
                 href="/#contact"
